@@ -25,19 +25,6 @@ The repository is organized as follows:
 - `entry_guide/`: Source files for the WETO Stack Entry Guide project
 - `software_attributes/`: Database files (YAMLs) and analysis scripts for portfolio analysis
 
-## Adding or Updating a Model
-
-Follow the [model onboarding guide](MODEL_ONBOARDING.md) to collect model-owner answers,
-review repository evidence, and update the catalog, listings, diagrams, and Entry Guide.
-Keep model-specific answers and decisions in `software_attributes/onboarding/`; the
-[WTK onboarding record](software_attributes/onboarding/wtk.md) covers repository replacement,
-the [FLUME onboarding record](software_attributes/onboarding/flume.md) covers a new
-coupled-model addition, and the [FLARE onboarding record](software_attributes/onboarding/flare.md)
-covers required ERF coupling and the dedicated Extreme Events Entry Guide pathway.
-The [b3_secfem onboarding record](software_attributes/onboarding/b3_secfem.md) covers a
-supporting solver beneath SONATA, consumer-side dependencies, and the Design guide's
-2-D blade-section recommendations.
-
 ## Dependencies
 
 The Python-based analysis scripts and Jupyter Book project dependencies are listed in
